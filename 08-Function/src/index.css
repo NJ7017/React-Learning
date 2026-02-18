@@ -1,0 +1,29 @@
+.box{
+  width:80vh;
+  margin: 50px auto;
+  height:80vh;
+  background-color:blue;
+
+}
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+
+.page1{
+  height: 100vh;
+  background-color: rgb(213, 118, 118);
+  width: 100%;
+}
+.page2{
+  height: 100vh;
+  background-color: green ;
+  width: 100%;
+}
+.page3{
+  height: 100vh;
+  background-color: skyblue;
+  width: 100%;
+}
